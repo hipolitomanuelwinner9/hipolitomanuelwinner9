@@ -1,16 +1,60 @@
-## Hi there 👋
+# 👋 Olá, eu sou Hipólito Manuel
 
-<!--
-**hipolitomanuelwinner9/hipolitomanuelwinner9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor de Software | 🌐 Desenvolvedor Web | 🖥️ Técnico Informático | 🎓 Estudante de Ciência da Computação | 🎨 Designer Gráfico | ✍️ Escritor & Cronista
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre Mim
+
+Sou Técnico Informático formado pelo Instituto Médio Politécnico Alda Lara e estudante de Ciência da Computação no Instituto Politécnico Metropolitano de Angola (IMETRO).
+
+Tenho experiência em desenvolvimento de software, desenvolvimento web, suporte técnico, hardware, bases de dados (SQL/MySQL), design gráfico e comunicação via satélite (VSAT).
+
+Estou sempre à procura de novos desafios e oportunidades para aprender e criar soluções inovadoras.
+
+---
+
+## 🛠️ Tecnologias
+
+- HTML5
+- CSS3
+- JavaScript
+- Python
+- PHP
+- Java (em aprendizagem)
+- SQL / MySQL
+- Git
+- GitHub
+
+---
+
+## 💼 Áreas de Interesse
+
+- Desenvolvimento Web
+- Desenvolvimento de Software
+- Bases de Dados
+- Hardware e Redes
+- Design Gráfico
+- Comunicação via Satélite (VSAT)
+
+---
+
+## 🎯 Objetivo
+
+Construir soluções modernas, eficientes e intuitivas, unindo tecnologia, criatividade e inovação.
+
+---
+
+## 📫 Contacto
+
+📍 Luanda, Angola
+
+🔗 LinkedIn: (adicionar depois)
+
+🌐 Portfólio: (em desenvolvimento)
+
+📧 E-mail: (adicionar depois)
+
+---
+
+> "Transformando ideias em soluções através da tecnologia."
